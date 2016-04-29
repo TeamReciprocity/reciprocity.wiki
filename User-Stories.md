@@ -1,16 +1,21 @@
 ## USER:    
 ### MVP
-As a user, I want to go to the homepage and see the most recent recipes.    
-As a user, I want to be able to create an account.    
-As a user, I want to be able to login/out of my account.    
-As a user, I want to be able to create a recipe.    
-As a user, I want to be able to edit my recipes.    
+As a user, I want to go to the homepage and see the most recent recipes, so I can stay up date on the latest recipes.    
+As a user, I want to be able to create an account so I can share my recipes with the world.    
+As a user, I want to be able to logout of my account so that my roommate doesn't upload terrible recipes under my account.    
+As a user, I want to be able to create and save a new recipe so I can demonstrate my kitchen prowess.     
+As a user, I want to be able to edit my recipes in case I make a mistake when I created it. 
+    
 
 ### STRETCH:    
-As a user, I want to go the homepage and see the most liked/modified recipes    
-As a user I want to be able to create a variation of an existing recipe.    
+As a user, I want to go the homepage and see trending recipes    
+As a user I want to be able to create a variation of an existing recipe, because my way is better.     
 As a user, I want to be able to tag my recipes    
-As a user, I want to go to the home page and see an index of recipe tags and be able to navigate to subsets of recipes    
+As a user, I want to go to the home page and see an index of recipe tags and be able to navigate to subsets of recipes so I only see the kind of recipes I am looking for.    
+As a user, I want to be able to type in a search term to be able to explore other ingredients
+As a user, I want to be able to favorite, and save recipes into my recipe bin/box/book so I can easily find them later.    
+As a user, I want to be able to indicate preferred and disliked ingredients on my profile to facilitate recipe exploration.     
+As a user, I want to control if my recipe is public or private so that I have the option to share with the world or hoard knowledge for myself.    
 
 
 ## DEVELOPER:
@@ -19,5 +24,7 @@ As a developer, I want to have clean separation of applications.
 As a developer, I want to have a live Django app on an EC2 instance by the end of day one.    
 As a developer, I want 2 EC2 instances. 1 for staging and confirming the app functions as expected, and another to be the production environment.    
 As a developer, I want to use 'through' to add measurements to the many to many relationship between recipes and ingredients    
-As a developer, I want clearly defined models in place on day 2.    
+As a developer, I want clearly defined models in place on day 2.  
+As a developer, I want to understand and use a self-referential database relationship.    
+
 
