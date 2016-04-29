@@ -39,19 +39,19 @@
 
 
 ## DEVELOPER:
-"0". As a developer, I want to use a TDD approach to define problem spaces and build robust code.
+- "0". As a developer, I want to use a TDD approach to define problem spaces and build robust code.
     - ongoing
 
-"1". As a developer, I want an achievable MVP    
+- "1". As a developer, I want an achievable MVP    
     - 2 days
 
-"1". As a developer, I want to have a live Django app on an EC2 instance by the end of day one.    
+- "1". As a developer, I want to have a live Django app on an EC2 instance by the end of day one.    
     - 4 hours
 
-"1". As a developer, I want to use 'through' to add measurements to the many to many relationship between recipes and ingredients    
+- "1". As a developer, I want to use 'through' to add measurements to the many to many relationship between recipes and ingredients    
     - 2 - 4 hours
 
-"1". As a developer, I want clearly defined models in place on day 2.  
+- "1". As a developer, I want clearly defined models in place on day 2.  
     - 1 day
 
 "1". As a developer, I want to implement bootstrap so I can avoid excessive front end config work.
