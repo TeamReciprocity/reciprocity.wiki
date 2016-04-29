@@ -1,21 +1,41 @@
 ## USER:    
 ### MVP
 1. As a user, I want to be able to create an account so I can share my recipes with the world.    
+    - implement django registration
+    - 2 - 4 hours
 2. As a user, I want to be able to logout of my account so that my roommate doesn't upload terrible recipes under my account.    
+    - implement django registration
+    - 1 hour
 3. As a user, I want to go to the homepage and see the most recent recipes, so I can stay up date on the latest recipes.    
+    - 2 - 4 hours
 4. As a user, I want to be able to create and save a new recipe so I can demonstrate my kitchen prowess.     
-5. As a user, I want to be able to edit my recipes in case I make a mistake when I created it. 
+    - 4 hours
+    - requires elastic count of new ingredient model instances
+5. As a user, I want to be able to edit my recipes in case I make a mistake when I created it.    
+    - 4 - 6 hours
     
 
 ### STRETCH:    
 As a user, I want to go the homepage and see trending recipes    
+    - 4 hours
 As a user I want to be able to create a variation of an existing recipe, because my way is better.     
+    - 8 hours
 As a user, I want to be able to tag my recipes    
+    - adding another app, the tap app
+    - 8 hours
 As a user, I want to go to the home page and see an index of recipe tags and be able to navigate to subsets of recipes so I only see the kind of recipes I am looking for.    
+    - 6 - 8 if tags in place
 As a user, I want to be able to type in a search term to be able to explore other ingredients
-As a user, I want to be able to favorite, and save recipes into my recipe bin/box/book so I can easily find them later.    
+    - 8+ hours
+    - separate, pre-built tool
+As a user, I want to be able to favorite and to save recipes into my recipe bin/box/book so I can easily find them later.    
+    - 2 - 4 hours
 As a user, I want to be able to indicate preferred and disliked ingredients on my profile to facilitate recipe exploration.     
+    - 1 hour to implement model field
+    - 4 - 8 hours to use that field to filter querysets
 As a user, I want to control if my recipe is public or private so that I have the option to share with the world or hoard knowledge for myself.    
+    - 1 hour to implement model field
+    - 4 - 8 hours to use that field to filter querysets
 
 
 ## DEVELOPER:
