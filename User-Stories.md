@@ -19,6 +19,7 @@ As a user, I want to control if my recipe is public or private so that I have th
 
 
 ## DEVELOPER:
+As a developer, I want an achievable MVP    
 As a developer, I want to use class based views to let Django do the magic. Except if editing 2 models with 1 form.    
 As a developer, I want to have clean separation of applications.    
 As a developer, I want to have a live Django app on an EC2 instance by the end of day one.    
@@ -26,5 +27,7 @@ As a developer, I want 2 EC2 instances. 1 for staging and confirming the app fun
 As a developer, I want to use 'through' to add measurements to the many to many relationship between recipes and ingredients    
 As a developer, I want clearly defined models in place on day 2.  
 As a developer, I want to understand and use a self-referential database relationship.    
-
+As a developer, I want to use the Django-Registration add on to handle user registration.
+As a developer, I want to use a base template to carry the brand and some elements across all pages.  
+As a developer, I want to know how to create a variable number of models (ingredients) at the same time I am creating another model instance (recipe).  
 
