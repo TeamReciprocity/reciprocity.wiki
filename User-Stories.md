@@ -75,5 +75,5 @@
 "2". As a developer, I want to know how to create a variable number of models (ingredients) at the same time I am creating another model instance (recipe).  
     - 4 hours
 
-"3". As a developer, I want to use class based views to let Django do the magic. Except if editing 2 models with 1 form.
+"3". As a developer, I want to use class based views to let Django do the magic. Except if editing 2 models with 1 form.    
     - continuous, on-going
