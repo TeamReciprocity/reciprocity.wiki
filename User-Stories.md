@@ -16,24 +16,24 @@
     
 
 ### STRETCH:    
-As a user, I want to go the homepage and see trending recipes    
+- As a user, I want to go the homepage and see trending recipes    
     - 4 hours
-As a user I want to be able to create a variation of an existing recipe, because my way is better.     
+- As a user I want to be able to create a variation of an existing recipe, because my way is better.     
     - 8 hours
-As a user, I want to be able to tag my recipes    
+- As a user, I want to be able to tag my recipes    
     - adding another app, the tap app
     - 8 hours
-As a user, I want to go to the home page and see an index of recipe tags and be able to navigate to subsets of recipes so I only see the kind of recipes I am looking for.    
+- As a user, I want to go to the home page and see an index of recipe tags and be able to navigate to subsets of recipes so I only see the kind of recipes I am looking for.    
     - 6 - 8 if tags in place
-As a user, I want to be able to type in a search term to be able to explore other ingredients
+- As a user, I want to be able to type in a search term to be able to explore other ingredients
     - 8+ hours
     - separate, pre-built tool
-As a user, I want to be able to favorite and to save recipes into my recipe bin/box/book so I can easily find them later.    
+- As a user, I want to be able to favorite and to save recipes into my recipe bin/box/book so I can easily find them later.    
     - 2 - 4 hours
-As a user, I want to be able to indicate preferred and disliked ingredients on my profile to facilitate recipe exploration.     
+- As a user, I want to be able to indicate preferred and disliked ingredients on my profile to facilitate recipe exploration.     
     - 1 hour to implement model field
     - 4 - 8 hours to use that field to filter querysets
-As a user, I want to control if my recipe is public or private so that I have the option to share with the world or hoard knowledge for myself.    
+- As a user, I want to control if my recipe is public or private so that I have the option to share with the world or hoard knowledge for myself.    
     - 1 hour to implement model field
     - 4 - 8 hours to use that field to filter querysets
 
