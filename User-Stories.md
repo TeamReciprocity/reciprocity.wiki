@@ -21,7 +21,7 @@ As a user, I want to control if my recipe is public or private so that I have th
 ## DEVELOPER:
 As a developer, I want an achievable MVP    
 As a developer, I want to use class based views to let Django do the magic. Except if editing 2 models with 1 form.    
-- continuous, on-going
+- continuous, on-going    
 As a developer, I want to have clean separation of applications.    
 As a developer, I want to have a live Django app on an EC2 instance by the end of day one.    
 As a developer, I want 2 EC2 instances. 1 for staging and confirming the app functions as expected, and another to be the production environment.    
