@@ -1,8 +1,8 @@
 ## USER:    
 ### MVP
-3. As a user, I want to go to the homepage and see the most recent recipes, so I can stay up date on the latest recipes.    
 1. As a user, I want to be able to create an account so I can share my recipes with the world.    
 2. As a user, I want to be able to logout of my account so that my roommate doesn't upload terrible recipes under my account.    
+3. As a user, I want to go to the homepage and see the most recent recipes, so I can stay up date on the latest recipes.    
 4. As a user, I want to be able to create and save a new recipe so I can demonstrate my kitchen prowess.     
 5. As a user, I want to be able to edit my recipes in case I make a mistake when I created it. 
     
