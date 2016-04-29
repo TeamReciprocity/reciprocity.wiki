@@ -39,43 +39,43 @@
 
 
 ## DEVELOPER:
-- 0. As a developer, I want to practice good git hygiene.
+- \0: As a developer, I want to practice good git hygiene.
 
-- 0. As a developer, I want to use a TDD approach to define problem spaces and build robust code.
+- \0: As a developer, I want to use a TDD approach to define problem spaces and build robust code.
     - ongoing
 
-- 1. As a developer, I want an achievable MVP    
+- \1: As a developer, I want an achievable MVP    
     - 2 days
 
-- 1. As a developer, I want to have a live Django app on an EC2 instance by the end of day one.    
+- \1: As a developer, I want to have a live Django app on an EC2 instance by the end of day one.    
     - 4 hours
 
-- 1. As a developer, I want to use 'through' to add measurements to the many to many relationship between recipes and ingredients    
+- \1: As a developer, I want to use 'through' to add measurements to the many to many relationship between recipes and ingredients    
     - 2 - 4 hours
 
-- 1. As a developer, I want clearly defined models in place on day 2.  
+- \1: As a developer, I want clearly defined models in place on day 2.  
     - 1 day
 
-- 1. As a developer, I want to implement bootstrap so I can avoid excessive front end config work.
+- \1: As a developer, I want to implement bootstrap so I can avoid excessive front end config work.
     - 2 - 4 hours, and ongoing
 
-- 2. As a developer, I want 2 EC2 instances. 1 for staging and confirming the app functions as expected, and another to be the production environment.    
+- \2: As a developer, I want 2 EC2 instances. 1 for staging and confirming the app functions as expected, and another to be the production environment.    
     - 4 hours
 
-- 2. As a developer, I want to have clean separation of applications.    
+- \2: As a developer, I want to have clean separation of applications.    
     - 1 hour
 
-- 2. As a developer, I want to understand and use a self-referential database relationship.    
+- \2: As a developer, I want to understand and use a self-referential database relationship.    
     - 1 - 2 hours
 
-- 2. As a developer, I want to use the Django-Registration add on to handle user registration.
+- \2: As a developer, I want to use the Django-Registration add on to handle user registration.
     - 2 - 4 hours max
 
-- 2. As a developer, I want to use a base template to carry the brand and some elements across all pages.  
+- \2: As a developer, I want to use a base template to carry the brand and some elements across all pages.  
     - 1 - 3 hours
 
-- 2. As a developer, I want to know how to create a variable number of models (ingredients) at the same time I am creating another model instance (recipe).  
+- \2: As a developer, I want to know how to create a variable number of models (ingredients) at the same time I am creating another model instance (recipe).  
     - 4 hours
 
-- 3. As a developer, I want to use class based views to let Django do the magic. Except if editing 2 models with 1 form.    
+- \3: As a developer, I want to use class based views to let Django do the magic. Except if editing 2 models with 1 form.    
     - continuous, on-going
